@@ -2,6 +2,8 @@
 
 I'm a software engineer who builds whole products end to end: the data model, APIs, auth and permissions, real-time features, cloud infrastructure on **AWS**, and deployment. I've shipped across web, mobile, systems and ML, in JavaScript, Python, Dart, Java, C/C++ and C#. I'm not tied to one language; I pick the tool that fits the problem and use AI-assisted workflows to move fast, backed by tests and CI.
 
+At work, I build serverless, event-driven backends on AWS: Lambda, API Gateway, SQS and SNS, S3, EC2 and VPC networking, all defined as infrastructure as code with CDK. That code lives in private company repositories, so the projects below are my personal and university work.
+
 ## Featured projects
 
 | Project | What it does | Stack | Links |
@@ -12,7 +14,8 @@ I'm a software engineer who builds whole products end to end: the data model, AP
 
 ## What I work with
 
-- **Cloud and delivery:** AWS, GitHub Actions CI, Vercel, Git
+- **AWS (professional):** Lambda, API Gateway, SQS, SNS, S3, EC2, VPC, CDK (infrastructure as code)
+- **Delivery:** GitHub Actions CI, Vercel, Git
 - **Web:** React, Vite, Tailwind CSS, Node.js, Express, REST API design, Socket.IO, JWT auth
 - **Mobile:** Flutter
 - **Data:** PostgreSQL, MongoDB, SQLite, Firebase Realtime Database
