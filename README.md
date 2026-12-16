@@ -1,6 +1,6 @@
 ### Hi, I'm Matthew
 
-I'm a full-stack developer who mostly works in **React** and **Node.js**. I like building whole products end to end: the data model, the API, auth and permissions, real-time features, and deployment.
+I'm a software engineer who builds whole products end to end: the data model, APIs, auth and permissions, real-time features, cloud infrastructure on **AWS**, and deployment. I've shipped across web, mobile, systems and ML, in JavaScript, Python, Dart, Java, C/C++ and C#. I'm not tied to one language; I pick the tool that fits the problem and use AI-assisted workflows to move fast, backed by tests and CI.
 
 ## Featured projects
 
@@ -10,13 +10,14 @@ I'm a full-stack developer who mostly works in **React** and **Node.js**. I like
 | **GiftWise** | Shared event wishlists. Friends pledge gifts privately, limited to one per person per event, so nobody buys a duplicate. | React · Express · MongoDB/Mongoose · JWT · Cloudinary | [Live demo](https://giftwise74.vercel.app) · [Repo](https://github.com/matthew7402/GiftWise) |
 | **Hedeiaty** | A mobile gift-list app with a local SQLite database synced to Firebase Realtime Database, plus Firebase Auth and notifications. | Flutter · Dart · Firebase | [Repo](https://github.com/matthew7402/Hedeiaty_Mobile_App) |
 
-## Tech I work with
+## What I work with
 
-- **Frontend:** React, Vite, Tailwind CSS, React Router, axios
-- **Backend:** Node.js, Express, REST API design, Socket.IO, JWT auth
-- **Data:** PostgreSQL, MongoDB/Mongoose, SQLite, Firebase Realtime Database
-- **Tooling and services:** Git, GitHub Actions, Vercel, Stripe, Cloudinary
-- **Also:** Dart/Flutter, Python, Java, C/C++, C#
+- **Cloud and delivery:** AWS, GitHub Actions CI, Vercel, Git
+- **Web:** React, Vite, Tailwind CSS, Node.js, Express, REST API design, Socket.IO, JWT auth
+- **Mobile:** Flutter
+- **Data:** PostgreSQL, MongoDB, SQLite, Firebase Realtime Database
+- **Integrations:** Stripe payments, Cloudinary media
+- **Languages:** JavaScript, Python, Dart, Java, C/C++, C#, SQL, plus Verilog/VHDL from hardware work
 
 ## University team projects
 
